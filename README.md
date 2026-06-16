@@ -1,6 +1,6 @@
 # Привет! Я Артемий 👋
 
-Я начинающий Software Developer, специализирующийся на автоматизации процессов, создании Telegram-ботов и разработке бэкенд-решений. Люблю чистый код, кастомные Linux-системы и интересные технические вызовы.
+Я начинающий разработчик, специализирующийся на автоматизации процессов, создании Telegram-ботов и разработке бэкенд-решений.
 
 ---
 
@@ -38,12 +38,12 @@
 ### 📊 Моя GitHub Статистика
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ТВОЙ_НИКНЕЙМ&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ТВОЙ_НИКНЕЙМ&layout=compact&theme=tokyonight" alt="Top Languages" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=smnmuted&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smnmuted&layout=compact&theme=tokyonight" alt="Top Languages" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ТВОЙ_НИКНЕЙМ&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=smnmutedМ&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
