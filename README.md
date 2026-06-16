@@ -6,9 +6,9 @@
 
 ### ⚙️ Стек технологий и инструменты
 
-* **Languages & Core:** Python, JavaScript, Bash
+* **Languages & Core:** Python, Java, Bash
 * **Frameworks & API:** Aiogram, Telebot, Google Apps Script
-* **Database & DevOps:** PostgreSQL, Docker, Git, Linux (Fedora/Debian)
+* **Database & DevOps:** SQL, Docker, Git, Linux 
 
 ---
 
