@@ -1,60 +1,31 @@
-# Привет! Я Артемий 👋
+# Привет, я Артемий Поздняков `[smnmuted]`
 
-Я начинающий разработчик, специализирующийся на автоматизации процессов, создании Telegram-ботов и разработке бэкенд-решений.
-
----
-
-### 🛠️ Мой Технологический Стек
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="40" height="40" />
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="40" height="40" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://img.icons8.com/color/48/000000/linux.png" alt="icon" width="40" height="40" />
-      <br>Linux
-    </td>
-    <td align="center" width="96">
-      <img src="https://img.icons8.com/color/48/000000/git.png" alt="icon" width="40" height="40" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <img src="https://img.icons8.com/color/48/000000/postgreesql.png" alt="icon" width="40" height="40" />
-      <br>PostgreSQL
-    </td>
-  </tr>
-</table>
-
-**В работе также использую:** `Google Apps Script` | `Aiogram / Telebot` | `Docker` | `Bash`
+Разработчик, специализирующийся на автоматизации процессов, создании бэкенд-решений и интеграции Telegram-ботов. Фокусируюсь на производительности кода, оптимизации баз данных и развертывании в Linux-среде.
 
 ---
 
-### 📊 Моя GitHub Статистика
+### ⚙️ Стек технологий и инструменты
+
+* **Languages & Core:** Python, JavaScript, Bash
+* **Frameworks & API:** Aiogram, Telebot, Google Apps Script
+* **Database & DevOps:** PostgreSQL, Docker, Git, Linux (Fedora/Debian)
+
+---
+
+### 📊 Статистика активности
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=smnmuted&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smnmuted&layout=compact&theme=tokyonight" alt="Top Languages" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=smnmuted&show_icons=true&theme=dark&hide_border=true&count_private=true&brand_color=fff" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smnmuted&layout=compact&theme=dark&hide_border=true&card_width=320" alt="Top Languages" height="150" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=smnmutedМ&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=smnmuted&theme=dark&hide_border=true" alt="GitHub Streak" width="100%" />
 </p>
 
 ---
 
-### 📫 Как со мной связаться
+### 📬 Контакты для связи
 
-<p align="left">
-  <a href="https://t.me/smntusc" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:smnmuted@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+* **Telegram:** [@smntusc](https://t.me/smntusc)
+* **Email:** [smnmuted@gmail.com](mailto:smnmuted@gmail.com)
