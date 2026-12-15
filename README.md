@@ -95,7 +95,6 @@
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Smnmuted&theme=github_dark&utcOffset=2" alt="Productive Time" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Smnmuted&theme=github_dark&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" height="165" />
 </div>
 
 <br />
